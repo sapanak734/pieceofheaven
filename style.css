@@ -1,0 +1,106 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f8f8f8;
+}
+
+header {
+    background: #df9b95;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background: #d49e99;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+section {
+    padding: 20px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    padding: 8px;
+    background: white;
+    margin: 5px 0;
+    border-radius: 5px;
+}
+#gallery {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    text-align: row;
+    padding: 20px;
+
+}
+
+#gallery img {
+    width: 250px;
+    height: 180px;
+    margin: 10px;
+    border-radius: 10px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+#gallery img:hover {
+    transform: scale(1.05);
+}#gallery {
+    text-align: row;
+    padding: 20px;
+}
+
+#gallery img {
+    width: 250px;
+    height: 180px;
+    margin: 10px;
+    border-radius: 10px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+#gallery img:hover {
+    transform: scale(1.05);
+}#gallery {
+    text-align: row;
+    padding: 20px;
+}
+
+#gallery img {
+    width: 250px;
+    height: 180px;
+    margin: 10px;
+    border-radius: 10px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+.hero {
+    background: url('images/restaurant.jpg') no-repeat center;
+    background-size: cover;
+    height: 300px;
+    color: white;
+    display: flex;
+    justify-content: row;
+    align-items: row;
+}
+
+
+
+footer {
+    background: #585555;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
